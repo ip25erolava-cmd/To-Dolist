@@ -1,0 +1,151 @@
+body{
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    display:flex;
+    flex-direction:column;
+    margin:0;
+ }
+ .content{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:40px;
+    margin-top:30px;
+    flex-wrap:wrap;
+ }
+ .logo-to-do{
+    width:95%;
+    height:85px;
+    background:white;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 20px;
+    margin:10px auto;
+ }
+ img{
+    height:75px;
+ }
+ .search-box input{
+    width:250px;
+    height:38px;
+    border-radius:20px;
+    padding-left:15px;
+    background-color:lavenderblush;
+    border:none;
+ }
+ .container-lapa{
+    background-color:lightpink;
+    border-radius:10px;
+    padding:30px;
+ }
+ 
+ .box{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+ }
+ 
+ .task{
+    display:flex;
+    align-items:center;
+    gap:15px;
+ }
+ 
+ input[type="checkbox"]{
+    width:25px;
+    height:25px;
+    accent-color:palevioletred;
+ }
+ 
+ .task-input{
+    width:500px;
+    height:55px;
+    border-radius:10px;
+    border:none;
+    padding-left:15px;
+    font-size:16px;
+ }
+ 
+ .button-container{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    margin-top:20px;
+ }
+ 
+ button{
+   width:120px;
+   height:40px;
+   border:none;
+   border-radius:10px;
+   background:black;
+   color:white;
+   cursor:pointer;
+}
+ button:hover{
+    background:palevioletred;
+ }
+ .container1{
+    width:300px;
+    height:500px;
+    background:white;
+    border-radius:10px;
+ }
+ 
+ .container-notes{
+    background:palevioletred;
+    color:white;
+    height:90px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:10px 10px 0 0;
+ }
+ 
+ .modal{
+    display:none;
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    justify-content:center;
+    align-items:center;
+ }
+ 
+ .modal-content{
+    background:lavenderblush;
+    padding:20px;
+    border-radius:10px;
+    width:450px;
+    height:400px;
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    overflow: scroll;
+ }
+ 
+ .modal-content form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+ }
+ 
+ .modal-content input{
+    height:60px;
+    border-radius:10px;
+    border:1px solid gray;
+    padding-left:10px;
+ }
+ 
+ .close{
+    position:absolute;
+    top:10px;
+    right:15px;
+    font-size:28px;
+    cursor:pointer;
+ }
+ 
+ 
